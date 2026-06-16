@@ -1,0 +1,208 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #fff;
+  color: #111;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ── NAV ── */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 80px;
+}
+
+.nav-logo {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+  font-size: 15px;
+}
+
+.nav-links a:hover { opacity: 0.6; }
+
+/* ── HERO ── */
+.hero {
+  padding: 40px 80px 60px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+}
+
+.hero-label {
+  color: #6B6BF5;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.hero-heading {
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.hero-heading .accent { color: #6B6BF5; }
+
+.hero-right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding-top: 80px;
+}
+
+.hero-quote {
+  font-size: 12px;
+  color: #999;
+  max-width: 160px;
+}
+
+.hero-quote::before {
+  content: '';
+  display: block;
+  width: 28px;
+  height: 1px;
+  background: #aaa;
+  margin-bottom: 8px;
+}
+
+/* ── GALLERY ── */
+.gallery {
+  padding: 20px 80px 80px;
+  columns: 2;
+  column-gap: 20px;
+}
+
+.gallery-item {
+  break-inside: avoid;
+  margin-bottom: 20px;
+}
+
+.gallery-item img {
+  width: 100%;
+  display: block;
+}
+
+/* ── SERVICES ── */
+.services {
+  padding: 80px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.services-copy {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.services-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 40px;
+  padding-top: 4px;
+}
+
+.services-list span {
+  font-size: 14px;
+  color: #6B6BF5;
+  display: block;
+}
+
+/* ── AWARDS ── */
+.awards {
+  border-top: 1px solid #e5e5e5;
+  margin: 0 80px;
+  padding-bottom: 80px;
+}
+
+.award-group {
+  border-bottom: 1px solid #e5e5e5;
+  padding: 40px 0;
+  display: grid;
+  grid-template-columns: 200px 1fr;
+}
+
+.award-org {
+  font-weight: 700;
+  font-size: 15px;
+  padding-top: 4px;
+}
+
+.award-entries {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.award-row {
+  display: grid;
+  grid-template-columns: 180px 1fr auto;
+  gap: 20px;
+  align-items: start;
+}
+
+.award-category {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.award-project-name {
+  font-size: 13px;
+  color: #888;
+}
+
+.award-project-desc {
+  font-size: 13px;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+.award-year {
+  font-size: 13px;
+  color: #aaa;
+  white-space: nowrap;
+}
+
+/* ── FOOTER ── */
+footer {
+  padding: 28px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-logo {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 32px;
+  font-size: 15px;
+}
+
+.footer-social img {
+  height: 20px;
+  display: block;
+}
