@@ -1,0 +1,55 @@
+@use 'variables' as *;
+
+.awards {
+  border-top: 1px solid $border;
+  margin: 0 $pad-page;
+  padding-bottom: $pad-page;
+}
+
+.award-group {
+  border-bottom: 1px solid $border;
+  padding: 40px 0;
+  display: grid;
+  grid-template-columns: 200px 1fr;
+}
+
+.award-org {
+  font-weight: 700;
+  font-size: $size-base;
+  padding-top: 4px;
+}
+
+.award-entries {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.award-row {
+  display: grid;
+  grid-template-columns: 180px 1fr auto;
+  gap: 20px;
+  align-items: start;
+}
+
+.award-category {
+  font-weight: 700;
+  font-size: $size-base;
+}
+
+.award-project-name {
+  font-size: $size-sm;
+  color: $text-muted;
+}
+
+.award-project-desc {
+  font-size: $size-sm;
+  color: $text-light;
+  margin-top: 4px;
+}
+
+.award-year {
+  font-size: $size-sm;
+  color: $text-light;
+  white-space: nowrap;
+}

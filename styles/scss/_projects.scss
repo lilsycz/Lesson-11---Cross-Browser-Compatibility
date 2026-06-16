@@ -1,0 +1,79 @@
+@use 'variables' as *;
+
+.project-intro {
+  padding: 60px $pad-page 80px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+
+  &__heading {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin-bottom: 28px;
+  }
+
+  &__body {
+    font-size: $size-base;
+    color: $text-muted;
+    line-height: 1.7;
+    margin-bottom: 16px;
+  }
+}
+
+.project-meta {
+  width: 100%;
+  border-collapse: collapse;
+
+  tr {
+    border-bottom: 1px solid $border;
+  }
+
+  &__label {
+    padding: 14px 20px 14px 0;
+    font-size: $size-sm;
+    color: $text-muted;
+    white-space: nowrap;
+    width: 120px;
+  }
+
+  &__value {
+    padding: 14px 0;
+    font-size: $size-sm;
+    font-weight: 700;
+  }
+}
+
+.project-hero-img {
+  padding: 0 $pad-page;
+
+  img {
+    width: 100%;
+    display: block;
+  }
+}
+
+.project-body-text {
+  padding: 60px $pad-page;
+
+  p {
+    font-size: $size-base;
+    color: $text-muted;
+    line-height: 1.7;
+    max-width: 860px;
+  }
+}
+
+.project-grid {
+  padding: 0 $pad-page 100px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+
+  &__item img {
+    width: 100%;
+    display: block;
+  }
+}

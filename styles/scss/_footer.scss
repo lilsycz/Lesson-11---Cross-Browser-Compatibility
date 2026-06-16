@@ -1,0 +1,24 @@
+@use 'variables' as *;
+
+footer {
+  padding: 28px $pad-page;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .footer-logo {
+    font-weight: 700;
+    font-size: $size-md;
+  }
+
+  .footer-nav {
+    display: flex;
+    gap: 32px;
+    font-size: $size-base;
+  }
+
+  .footer-social img {
+    height: 20px;
+    display: block;
+  }
+}

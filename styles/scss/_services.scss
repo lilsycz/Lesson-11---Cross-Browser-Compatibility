@@ -1,0 +1,28 @@
+@use 'variables' as *;
+
+.services {
+  padding: $pad-page;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+
+  &-copy {
+    font-size: $size-lg;
+    font-weight: 700;
+    line-height: 1.5;
+  }
+
+  &-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 40px;
+    padding-top: 4px;
+
+    span {
+      font-size: 14px;
+      color: $accent;
+      display: block;
+    }
+  }
+}

@@ -1,0 +1,10 @@
+@use 'variables' as *;
+
+.gallery {
+  padding: 20px $pad-page 80px;
+
+  img {
+    width: 100%;
+    display: block;
+  }
+}

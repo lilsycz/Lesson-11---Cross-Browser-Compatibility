@@ -1,0 +1,75 @@
+@use 'variables' as *;
+
+.contact {
+  padding: 60px $pad-page 80px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+
+  &__heading {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin-bottom: 28px;
+  }
+
+  &__subtext {
+    font-size: $size-base;
+    color: $text-muted;
+    line-height: 1.6;
+    max-width: 340px;
+  }
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border-bottom: 1px solid $border;
+    padding-bottom: 12px;
+
+    label {
+      font-size: $size-base;
+      color: $text-muted;
+    }
+
+    input {
+      border: none;
+      outline: none;
+      font-family: $font-base;
+      font-size: $size-base;
+      background: transparent;
+      padding: 4px 0;
+    }
+  }
+
+  &__btn {
+    align-self: flex-start;
+    background: $accent;
+    color: #fff;
+    border: none;
+    padding: 14px 32px;
+    font-family: $font-base;
+    font-size: $size-base;
+    font-weight: 700;
+    cursor: pointer;
+
+    &:hover { opacity: 0.85; }
+  }
+}
+
+.contact-map {
+  padding: 0 $pad-page 100px;
+
+  img {
+    width: 100%;
+    display: block;
+  }
+}

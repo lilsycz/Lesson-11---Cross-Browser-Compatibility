@@ -1,0 +1,21 @@
+@use 'variables' as *;
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px $pad-page;
+
+  .nav-logo {
+    font-weight: 700;
+    font-size: $size-md;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 32px;
+    font-size: $size-base;
+
+    a:hover { opacity: 0.6; }
+  }
+}
